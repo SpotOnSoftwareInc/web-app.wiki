@@ -2,14 +2,15 @@
 Note that every document has a unique field called `_id` used to identify it.
 
 ## businesses
+* **email:** `String`
+* **password:** `String`
 * **companyName:** `String`
 * **disclosure:** `String`
 * **fname:** `String`
 * **lname:** `String`
-* **email:** `String`
 * **phone:** `String`
 * **logo:** `String` *(optional)* path to image file
-* **style:** `Style Object`
+* **walkins:** `boolean`
 
 ## employees
 * **business:** `ObjectId`
