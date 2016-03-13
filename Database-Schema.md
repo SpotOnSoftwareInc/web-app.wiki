@@ -5,7 +5,6 @@ Note that every document has a unique field called `_id` used to identify it.
 * **email:** `String`
 * **password:** `String`
 * **companyName:** `String`
-* **disclosure:** `String`
 * **fname:** `String`
 * **lname:** `String`
 * **phone:** `String`
@@ -14,16 +13,22 @@ Note that every document has a unique field called `_id` used to identify it.
 
 ## employees
 * **business:** `ObjectId`
-* **email:** `String`
-* **fname:** `String` *(optional)*
-* **lname:** `String` *(optional)*
 * **password:** `String`
 * **phone:** `String` Format is 1234567890, does not include dashes.
-* **admin:** `Boolean`
+* **fname:** `String`
+* **lname:** `String`
+* **email:** `String`
 * **smsNotify:** `Boolean`
 * **emailNotify:** `Boolean`
+* **role:** `String` see [roles](#roles) for possible values
 * **registerToken:** `String` *(optional)* When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it.
 
+#### roles
+1. **visitor:** The person who has made an appointment and is waiting to be helped.
+2. **provider:** The person who will give service to the visitor (e.g. doctor, instructor).
+3. **staff:** The person in charge of managing check-ins and check-outs at the office (e.g. the receptionist).
+4. **busAdmin:** The administrator of the business (usually the owner(s)).
+5. **saasAdmin:** The person who bills and provides iReceptionist to businesses (e.g. Peter).
 ## appointments
 * **business:** `ObjectId`
 * **employee:** `ObjectId`
