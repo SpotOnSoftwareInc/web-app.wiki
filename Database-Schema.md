@@ -24,11 +24,10 @@ Note that every document has a unique field called `_id` used to identify it.
 * **registerToken:** `String` *(optional)* When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it.
 
 #### roles
-Roles are ordered with increasing permissions.
-1. **provider:** The person who will give service to the visitor (e.g. doctor, instructor).
-2. **staff:** The person in charge of managing check-ins and check-outs at the office (e.g. the receptionist).
-3. **busAdmin:** The administrator of the business (usually the owner(s)).
-4. **saasAdmin:** The person who bills and provides iReceptionist to businesses (e.g. Peter).
+* **provider:** The person who will give service to the visitor (e.g. doctor, instructor).
+* **staff:** The person in charge of managing check-ins and check-outs at the office (e.g. the receptionist).
+* **busAdmin:** The administrator of the business (usually the owner(s)).
+* **saasAdmin:** The person who bills and provides iReceptionist to businesses (e.g. Peter).
 
 
 ## appointments
