@@ -29,6 +29,8 @@ Note that every document has a unique field called `_id` used to identify it.
 3. **staff:** The person in charge of managing check-ins and check-outs at the office (e.g. the receptionist).
 4. **busAdmin:** The administrator of the business (usually the owner(s)).
 5. **saasAdmin:** The person who bills and provides iReceptionist to businesses (e.g. Peter).
+
+
 ## appointments
 * **business:** `ObjectId`
 * **employee:** `ObjectId`
