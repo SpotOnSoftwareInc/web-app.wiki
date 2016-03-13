@@ -11,19 +11,6 @@ Note that every document has a unique field called `_id` used to identify it.
 * **logo:** `String` *(optional)* path to image file
 * **style:** `Style Object`
 
-### Style Object
-* **buttonBgColor:** `String` Hex color code (e.g. "#F0F0F0")
-* **buttonTextColor:** `String` Hex color code (e.g. "#F0F0F0")
-* **containerBgColor:** `String` Hex color code (e.g. "#F0F0F0F0"). Contains alpha value.
-* **containerFontColor:** `String` Hex color code (e.g. "#F0F0F0F0"). Contains alpha value.
-
-## mobileTokens
-* **business:** `ObjectId`
-* **employee:** `ObjectId` Employee who authorized this device
-* **name:** `String` 
-
-Note: The `_id` acts as the auth token
-
 ## employees
 * **business:** `ObjectId`
 * **email:** `String`
