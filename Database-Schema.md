@@ -2,15 +2,14 @@
 Note that every document has a unique field called `_id` used to identify it.
 
 ## appointments
+* **checkinTime:** `Int`
+* **provider:** `String`
+* **apptTime:** `String`
+* **visitor:** `String`
+* **businessInfo:** `String`
 * **business:** `ObjectId`
-* **employee:** `ObjectId`
-* **date:** `Date`
-* **fname:** `String`
-* **lname:** `String`
-* **dob:** `String` (must be in MM/DD/YYYY format. If user inputs single digit MM or DD, 0 will be added for them)
-* **email:** `String`
+* **providers:** `ObjectId`
 * **state:** `String` see [states](#states) for possible values
-* **confirmationCode:** `String`
 
 ## businesses
 * **email:** `String`
@@ -24,15 +23,15 @@ Note that every document has a unique field called `_id` used to identify it.
 
 ## employees
 * **business:** `ObjectId`
-* **password:** `String`
-* **phone:** `String` Format is 1234567890, does not include dashes.
 * **fname:** `String`
 * **lname:** `String`
 * **email:** `String`
+* **registrationToken:** `String` *(optional)* When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it.
+* **password:** `String`
+* **phone:** `String` Format is 1234567890, does not include dashes.
 * **smsNotify:** `Boolean`
 * **emailNotify:** `Boolean`
 * **role:** `String` see [roles](#roles) for possible values
-* **registerToken:** `String` *(optional)* When a business first adds an employee a token is generated for them. They're sent a link with this token attached to it.
 
 #### roles
 * **provider:** The person who will give service to the visitor (e.g. doctor, instructor).
