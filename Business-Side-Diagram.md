@@ -1,3 +1,5 @@
-[https://drive.google.com/file/d/0B0bvgVBcFF1YekpsQnNwMFpNVWc/view?usp=sharing](https://drive.google.com/file/d/0B0bvgVBcFF1YekpsQnNwMFpNVWc/view?usp=sharing)
+Business Side Diagram: 
+![alt text][logo]
 
+[logo]: https://github.com/johnnyprc/images/blob/master/1.png ""
 
