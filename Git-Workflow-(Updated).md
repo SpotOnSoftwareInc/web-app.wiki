@@ -3,8 +3,7 @@
 ## The Main Branches
 The two main branches are:
 
-1. `master`: The `head` of this branch is production-ready. If we suddenly had to turn in our assignment this is what we would use. Never commit to this.
-2. `develop`: The main branch we'll be using. When you want to make a new feature, branch off of this. Never commit directly to this.
+1. `develop`: The main branch we'll be using. When you want to make a new feature, branch off of this. Never commit directly to this.
 
 ## Workflow Steps
 When developing you'll be using feature branches. This is the workflow you'll be using:
